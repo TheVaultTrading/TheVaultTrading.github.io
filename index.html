@@ -62,6 +62,13 @@ p.lead{font-size:19px;color:#c9ccd1;max-width:680px;margin:0 0 26px}
 .narrow p{color:#c9ccd1}
 .grid{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-top:28px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.people{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);margin-top:28px}
+.person{display:flex;gap:16px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.person img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+.person h3{margin:0 0 2px;font-size:18px}
+.person .role{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.06em;margin:0 0 8px}
+.person p{margin:0;color:var(--muted);font-size:15px}
+@media(max-width:760px){.people{grid-template-columns:1fr}}
 .card .n{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.1em}
 .card p{margin:0;color:var(--muted);font-size:15px}
 .steps{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin:28px 0}
@@ -101,7 +108,7 @@ footer p{max-width:860px}
       <a class="hide" href="#membership">Membership</a>
       <a class="hide" href="#library">Free ICT library</a>
       <a class="hide" href="#faq">FAQ</a>
-      <a class="btn sm" data-checkout href="#">Start free trial</a>
+      <a class="btn sm" data-checkout href="https://whop.com/checkout/plan_FnfuEl4EpISaC">Start free trial</a>
     </nav>
   </div>
 </header>
@@ -114,8 +121,8 @@ footer p{max-width:860px}
     <h1>Trade the session with a plan, live, alongside people who do the work.</h1>
     <p class="lead">Live trading sessions across Asia, London and New York, a written plan before each session we trade, and your own trade journal. New here? Start with the free ICT library.</p>
     <div class="cta">
-      <a class="btn" data-checkout href="#">Start 7-day free trial</a>
-      <a class="btn ghost" data-free href="#">Get the free ICT library</a>
+      <a class="btn" data-checkout href="https://whop.com/checkout/plan_FnfuEl4EpISaC">Start 7-day free trial</a>
+      <a class="btn ghost" data-free href="https://whop.com/thevaulttrading">Get the free ICT library</a>
     </div>
     <p class="small muted">7-day free trial, then $39.99 every 30 days until you cancel. The ICT library is free and needs no card.</p>
     <div class="banner" id="media"><picture><source type="image/webp" srcset="assets/banner-800.webp 800w, assets/banner-1200.webp 1200w, assets/banner-1800.webp 1800w" sizes="(max-width: 1100px) 100vw, 1060px"><img src="assets/banner.jpg" alt="The Vault banner" width="1800" height="675" decoding="async"></picture><button class="play" id="play" type="button" hidden aria-label="Play the video"><span></span><b>Watch how a session works</b></button></div>
@@ -129,7 +136,7 @@ footer p{max-width:860px}
     <p>Because the material was free to begin with. The ICT library is nine modules and a glossary, built on ICT's free YouTube mentorship and organised so you can work through it in order.</p>
     <p>Information is not what most traders are missing. What is hard is using it on a live chart, with a plan, and writing down what you did afterwards. That part is what membership is for.</p>
     <p>So take the library, study it, and test it yourself before you decide anything.</p>
-    <p><a class="btn ghost" data-free href="#">Get the free ICT library</a></p>
+    <p><a class="btn ghost" data-free href="https://whop.com/thevaulttrading">Get the free ICT library</a></p>
     <p class="small muted">The Vault is independent and is not affiliated with, endorsed by or sponsored by ICT (The Inner Circle Trader).</p>
   </div>
 </section>
@@ -146,6 +153,14 @@ footer p{max-width:860px}
       <div class="card"><div class="n">05</div><h3>The same for everyone</h3><p>Sessions are general education. No signals, no copy trading, and no advice on your account or positions.</p></div>
       <div class="card"><div class="n">06</div><h3>Do your own testing</h3><p>Nothing here replaces your own back testing. Study it, test it, and decide for yourself.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="founders" hidden>
+  <div class="wrap">
+    <p class="eyebrow">Who runs it</p>
+    <h2>The people on the call.</h2>
+    <div class="people" id="people"></div>
   </div>
 </section>
 
@@ -200,7 +215,7 @@ footer p{max-width:860px}
           <li>Community chat</li>
           <li>Unlocked when you accept the Member Agreement</li>
         </ul>
-        <a class="btn ghost" data-free href="#">Get the free ICT library</a>
+        <a class="btn ghost" data-free href="https://whop.com/thevaulttrading">Get the free ICT library</a>
       </div>
       <div class="tier paid">
         <h3>Vault Membership</h3>
@@ -211,7 +226,7 @@ footer p{max-width:860px}
           <li><strong>Session Bias:</strong> the plan for each session we trade, posted before it opens.</li>
           <li><strong>Trade Journal:</strong> your own thread to log every trade, losses included.</li>
         </ul>
-        <a class="btn" data-checkout href="#">Start 7-day free trial</a>
+        <a class="btn" data-checkout href="https://whop.com/checkout/plan_FnfuEl4EpISaC">Start 7-day free trial</a>
         <p class="small muted" style="margin:14px 0 0">After checkout: open Claim Discord Access Here on Whop and connect your Discord account, then accept the Member Agreement. The Trading Floor unlocks once both are done.</p>
         <p class="small muted" style="margin:10px 0 0">Nothing is charged during the 7-day trial. A payment method is required to start it, and each Whop account gets one trial. If you don't cancel before the trial ends, $39.99 is charged automatically, then again every 30 days until you cancel. You can cancel anytime from your Whop account. Payments and billing are handled by Whop.</p>
       </div>
@@ -238,8 +253,8 @@ footer p{max-width:860px}
     <h2>Start with the library. Join the sessions when you're ready.</h2>
     <p class="lead">Free to begin, and a 7-day trial before the membership is charged.</p>
     <div class="cta">
-      <a class="btn" data-checkout href="#">Start 7-day free trial</a>
-      <a class="btn ghost" data-free href="#">Get the free ICT library</a>
+      <a class="btn" data-checkout href="https://whop.com/checkout/plan_FnfuEl4EpISaC">Start 7-day free trial</a>
+      <a class="btn ghost" data-free href="https://whop.com/thevaulttrading">Get the free ICT library</a>
     </div>
   </div>
 </section>
@@ -266,8 +281,28 @@ var CONFIG = {
   CHECKOUT_URL: "https://whop.com/checkout/plan_FnfuEl4EpISaC",  // Vault Membership, 7-day trial
   FREE_URL: "https://whop.com/thevaulttrading",  // TODO: the free Whop product once it exists; until then, the store
   VIDEO_ID: "",   // YouTube video ID for the hero video (the part after "v="). Empty = not used.
-  VIDEO_FILE: ""  // or a video file hosted with the site, for example "assets/hero.mp4". Empty = the banner shows on its own.
+  VIDEO_FILE: "", // or a video file hosted with the site, for example "assets/hero.mp4". Empty = the banner shows on its own.
+  // "Who runs it" section. Empty = the section is not shown. One entry per founder, photo optional:
+  // { name: "Hoodie", role: "Co-founder", line: "One plain sentence. No income or results claims.", photo: "assets/hoodie.jpg" }
+  FOUNDERS: []
 };
+
+/* "Who runs it": built from CONFIG.FOUNDERS; the section stays hidden when the list is empty. */
+(function () {
+  var list = (CONFIG.FOUNDERS || []).filter(function (f) { return f && f.name; });
+  if (!list.length) return;
+  var box = document.getElementById("people");
+  list.forEach(function (f) {
+    var card = document.createElement("div"); card.className = "person";
+    if (f.photo) { var im = document.createElement("img"); im.src = f.photo; im.alt = f.name; im.width = 72; im.height = 72; im.loading = "lazy"; card.appendChild(im); }
+    var body = document.createElement("div");
+    var h = document.createElement("h3"); h.textContent = f.name; body.appendChild(h);
+    if (f.role) { var r = document.createElement("p"); r.className = "role"; r.textContent = f.role; body.appendChild(r); }
+    if (f.line) { var l = document.createElement("p"); l.textContent = f.line; body.appendChild(l); }
+    card.appendChild(body); box.appendChild(card);
+  });
+  document.getElementById("founders").hidden = false;
+})();
 
 /* Carry utm_* tags from this page's address onto the Whop links, so each traffic source can be measured. */
 function withTags(url) {
