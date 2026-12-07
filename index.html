@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Vault | Live futures trading sessions and a free ICT library</title>
+<meta name="description" content="Live trading sessions across Asia, London and New York, a session plan and a trade journal. Start with the free ICT library. Education only.">
+<meta property="og:title" content="The Vault">
+<meta property="og:description" content="Live futures trading sessions, a session plan and a trade journal. Start with the free ICT library.">
+<meta property="og:image" content="https://thevault.trade/assets/banner.jpg">
+<meta property="og:url" content="https://thevault.trade/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08090b">
+<link rel="canonical" href="https://thevault.trade/">
+<link rel="icon" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<style>
+:root{--bg:#08090b;--panel:#111317;--panel2:#16191e;--line:#23272e;--text:#e9eaec;--muted:#9aa0a8;--gold:#E2AA2F;--gold2:#f0c35a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--gold)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(8,9,11,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;gap:18px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.04em;color:var(--text);text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:8px}
+nav.links{margin-left:auto;display:flex;gap:22px;align-items:center}
+nav.links a{color:var(--muted);text-decoration:none;font-size:14px}
+nav.links a:hover{color:var(--text)}
+nav.links a.btn,nav.links a.btn:hover{color:#14110a}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;text-decoration:none;border-radius:10px;padding:13px 22px;background:var(--gold);color:#14110a}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid #3a3f48}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.sm{padding:9px 16px;font-size:14px}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+section[id]{scroll-margin-top:62px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 6px}
+p.lead{font-size:19px;color:#c9ccd1;max-width:680px;margin:0 0 26px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.hero{padding:64px 0 56px;background:radial-gradient(900px 420px at 50% -10%,rgba(226,170,47,.13),transparent 70%)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.banner{margin-top:38px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+.banner img{display:block;width:100%;height:auto}
+.banner{position:relative}
+.banner.video{aspect-ratio:16/9}
+.banner.video img{height:100%;object-fit:cover;filter:brightness(.55)}
+.banner iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;display:flex;align-items:center;gap:14px;background:rgba(8,9,11,.78);border:1px solid var(--gold);color:var(--text);border-radius:999px;padding:12px 22px 12px 12px;font:inherit;font-weight:700;cursor:pointer}
+.play[hidden]{display:none}
+.play:hover{background:rgba(8,9,11,.92)}
+.play span{width:44px;height:44px;border-radius:50%;background:var(--gold);position:relative;flex:none}
+.play span:after{content:"";position:absolute;left:17px;top:12px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #14110a}
+.narrow>*{max-width:700px}
+.narrow p{color:#c9ccd1}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card .n{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.1em}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin:28px 0}
+.step .num{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#14110a;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.tiers{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin-top:28px}
+.tier{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.tier.paid{border-color:rgba(226,170,47,.55);background:linear-gradient(180deg,rgba(226,170,47,.07),var(--panel) 45%)}
+.price{font-size:34px;font-weight:800;margin:6px 0 2px}
+.price span{font-size:15px;font-weight:500;color:var(--muted)}
+ul.check{list-style:none;padding:0;margin:16px 0 22px}
+ul.check li{padding:7px 0 7px 22px;position:relative;color:#c9ccd1;border-top:1px solid var(--line)}
+ul.check li:first-child{border-top:0}
+ul.check li:before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:2px;background:var(--gold)}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-weight:700}
+details[open] summary:after{content:"\2013"}
+details p{color:var(--muted);margin:10px 0 0}
+.final{text-align:center}
+.final p.lead{margin-left:auto;margin-right:auto}
+.final .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:36px 0 60px;color:var(--muted);font-size:13px}
+footer .links a{color:var(--muted);margin-right:16px}
+footer p{max-width:860px}
+@media (max-width:820px){.grid,.steps,.tiers{grid-template-columns:1fr}nav.links a.hide{display:none}section{padding:54px 0}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="The Vault logo">THE VAULT</a>
+    <nav class="links">
+      <a class="hide" href="#sessions">Sessions</a>
+      <a class="hide" href="#membership">Membership</a>
+      <a class="hide" href="#library">Free ICT library</a>
+      <a class="hide" href="#faq">FAQ</a>
+      <a class="btn sm" data-checkout href="#">Start free trial</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Futures trading education</p>
+    <h1>Trade the session with a plan, live, alongside people who do the work.</h1>
+    <p class="lead">Live trading sessions across Asia, London and New York, a written plan before each session we trade, and your own trade journal. New here? Start with the free ICT library.</p>
+    <div class="cta">
+      <a class="btn" data-checkout href="#">Start 7-day free trial</a>
+      <a class="btn ghost" data-free href="#">Get the free ICT library</a>
+    </div>
+    <p class="small muted">7-day free trial, then $39.99 every 30 days until you cancel. The ICT library is free and needs no card.</p>
+    <div class="banner" id="media"><img src="assets/banner.jpg" alt="The Vault banner" width="1800" height="676"><button class="play" id="play" type="button" hidden aria-label="Play the video"><span></span><b>Watch how a session works</b></button></div>
+  </div>
+</section>
+
+<section id="library">
+  <div class="wrap narrow">
+    <p class="eyebrow">No catch</p>
+    <h2>Why is the library free?</h2>
+    <p>Because the material was free to begin with. The ICT library is nine modules and a glossary, built on ICT's free YouTube mentorship and organised so you can work through it in order.</p>
+    <p>Information is not what most traders are missing. What is hard is using it on a live chart, with a plan, and writing down what you did afterwards. That part is what membership is for.</p>
+    <p>So take the library, study it, and test it yourself before you decide anything.</p>
+    <p><a class="btn ghost" data-free href="#">Get the free ICT library</a></p>
+    <p class="small muted">The Vault is independent and is not affiliated with, endorsed by or sponsored by ICT (The Inner Circle Trader).</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">How we work</p>
+    <h2>One model, a plan, and a record of every trade.</h2>
+    <div class="grid">
+      <div class="card"><div class="n">01</div><h3>One rules-based model</h3><p>Education built around a single model and the discipline to trade it. No strategy hopping.</p></div>
+      <div class="card"><div class="n">02</div><h3>The plan comes first</h3><p>The Session Bias is posted before each session we trade, so you know the plan before the open.</p></div>
+      <div class="card"><div class="n">03</div><h3>Live, on screen</h3><p>Voice calls with screen share during the key market sessions. You see the chart and the reasoning as it happens.</p></div>
+      <div class="card"><div class="n">04</div><h3>Losses are logged</h3><p>Your Trade Journal is your own thread for every trade: setup, risk and result, losses included.</p></div>
+      <div class="card"><div class="n">05</div><h3>The same for everyone</h3><p>Sessions are general education. No signals, no copy trading, and no advice on your account or positions.</p></div>
+      <div class="card"><div class="n">06</div><h3>Do your own testing</h3><p>Nothing here replaces your own back testing. Study it, test it, and decide for yourself.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sessions">
+  <div class="wrap">
+    <p class="eyebrow">The live sessions</p>
+    <h2>Three market sessions, one way of working.</h2>
+    <p class="lead">Members join consistent live voice calls with screen share during the key market sessions. Times are posted in #announcements; calls are not guaranteed every day.</p>
+    <div class="grid">
+      <div class="card"><div class="n">ASIA</div><h3>Asia session</h3><p>The plan is posted as the Session Bias before the session opens.</p></div>
+      <div class="card"><div class="n">LONDON</div><h3>London session</h3><p>The same model and the same rules, on a live chart.</p></div>
+      <div class="card"><div class="n">NEW YORK</div><h3>New York session</h3><p>Log what you did in your Trade Journal afterwards, losses included.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">What this is not</p>
+    <h2>No signals. No hype. No promises.</h2>
+    <div class="grid">
+      <div class="card"><h3>Not a signal group</h3><p>Nobody tells you what to buy or sell. You learn a model and make your own decisions.</p></div>
+      <div class="card"><h3>Not copy trading</h3><p>Sessions are general education and the same for everyone, never advice on your account.</p></div>
+      <div class="card"><h3>Not an income promise</h3><p>Futures trading involves substantial risk of loss. No results are guaranteed, and most of the work is yours.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Three steps.</h2>
+    <div class="steps">
+      <div class="step card"><div class="num">1</div><h3>Claim free access</h3><p>Create a free Whop account and claim access. No card is needed for the free tier.</p></div>
+      <div class="step card"><div class="num">2</div><h3>Connect Discord</h3><p>Connect your Discord account on Whop, then accept the Member Agreement to unlock the ICT library and the community chat.</p></div>
+      <div class="step card"><div class="num">3</div><h3>Try the Trading Floor</h3><p>When you want the live sessions, start the 7-day trial. Cancel from your Whop account whenever you like.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="membership">
+  <div class="wrap">
+    <p class="eyebrow">Membership</p>
+    <h2>Start free. Upgrade when you want the live sessions.</h2>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <p class="muted small">No payment needed.</p>
+        <ul class="check">
+          <li>ICT library: nine modules and a glossary</li>
+          <li>Community chat</li>
+          <li>Unlocked when you accept the Member Agreement</li>
+        </ul>
+        <a class="btn ghost" data-free href="#">Get the free ICT library</a>
+      </div>
+      <div class="tier paid">
+        <h3>Vault Membership</h3>
+        <div class="price">$39.99 <span>every 30 days, after a 7-day free trial</span></div>
+        <p class="muted small">Everything in the free server stays included.</p>
+        <ul class="check">
+          <li><strong>Live Trading Sessions:</strong> consistent live voice calls with screen share during the key market sessions (Asia, London and New York). Times are posted in #announcements; calls are not guaranteed every day.</li>
+          <li><strong>Session Bias:</strong> the plan for each session we trade, posted before it opens.</li>
+          <li><strong>Trade Journal:</strong> your own thread to log every trade, losses included.</li>
+        </ul>
+        <a class="btn" data-checkout href="#">Start 7-day free trial</a>
+        <p class="small muted" style="margin:14px 0 0">After checkout: open Claim Discord Access Here on Whop and connect your Discord account, then accept the Member Agreement. The Trading Floor unlocks once both are done.</p>
+        <p class="small muted" style="margin:10px 0 0">Nothing is charged during the 7-day trial. A payment method is required to start it, and each Whop account gets one trial. If you don't cancel before the trial ends, $39.99 is charged automatically, then again every 30 days until you cancel. You can cancel anytime from your Whop account. Payments and billing are handled by Whop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap narrow">
+    <p class="eyebrow">Questions</p>
+    <h2>Frequently asked questions</h2>
+    <details><summary>Is the ICT library really free?</summary><p>Yes. No card and no trial. It is built on ICT's free YouTube mentorship, and you unlock it by accepting the Member Agreement in the Discord.</p></details>
+    <details><summary>Do you run live calls every day?</summary><p>No fixed daily schedule is promised. We run consistent live calls during the key market sessions (Asia, London and New York), and times are posted in #announcements.</p></details>
+    <details><summary>Will you tell me what to trade?</summary><p>No. This is education, not signals and not financial advice. Sessions are general and the same for everyone. You make your own decisions.</p></details>
+    <details><summary>What markets do you cover?</summary><p>Index futures. The live sessions are run on Nasdaq futures (NQ and MNQ).</p></details>
+    <details><summary>How does the trial work?</summary><p>Nothing is charged during the 7-day trial. A payment method is required to start it, and each Whop account gets one trial. If you don't cancel before it ends, $39.99 is charged, then again every 30 days until you cancel.</p></details>
+    <details><summary>How do I cancel?</summary><p>From your Whop account, at any time. See the <a href="legal/refund-and-cancellation-policy.html">Refund and Cancellation Policy</a>.</p></details>
+    <details><summary>Why does it send me to Whop?</summary><p>Whop handles accounts, access and billing for The Vault, for the free tier and the membership. This site collects nothing itself. See the <a href="legal/privacy-policy.html">Privacy Policy</a>.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Start with the library. Join the sessions when you're ready.</h2>
+    <p class="lead">Free to begin, and a 7-day trial before the membership is charged.</p>
+    <div class="cta">
+      <a class="btn" data-checkout href="#">Start 7-day free trial</a>
+      <a class="btn ghost" data-free href="#">Get the free ICT library</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="links">
+      <a href="legal/terms-of-service.html">Terms of Service</a>
+      <a href="legal/privacy-policy.html">Privacy Policy</a>
+      <a href="legal/refund-and-cancellation-policy.html">Refund and Cancellation Policy</a>
+    </p>
+    <p>Education only, not financial advice. Futures trading involves substantial risk of loss and is not suitable for every investor. No results are guaranteed. Results shared by members or staff are individual experiences and are not typical. Nothing on this site is a recommendation to buy or sell any instrument.</p>
+    <p>The Vault is independent and is not affiliated with, endorsed by or sponsored by ICT (The Inner Circle Trader), or by any brokerage, prop firm or trading platform.</p>
+    <p>&copy; 2026 MNVCollectiveLLC, doing business as The Vault. Payments and billing are handled by Whop.</p>
+  </div>
+</footer>
+
+
+<script>
+/* Site settings. Fill these in before publishing (see site/README.md). */
+var CONFIG = {
+  CHECKOUT_URL: "https://whop.com/checkout/plan_FnfuEl4EpISaC",  // Vault Membership, 7-day trial
+  FREE_URL: "https://whop.com/thevaulttrading",  // TODO: the free Whop product once it exists; until then, the store
+  VIDEO_ID: ""  // YouTube video ID for the hero video (the part after "v="). Empty = the banner shows on its own.
+};
+
+/* Carry utm_* tags from this page's address onto the Whop links, so each traffic source can be measured. */
+function withTags(url) {
+  var tags = new URLSearchParams(location.search), out = new URL(url);
+  tags.forEach(function (v, k) { if (k.indexOf("utm_") === 0) out.searchParams.set(k, v); });
+  return out.toString();
+}
+document.querySelectorAll("[data-checkout]").forEach(function (a) { a.href = withTags(CONFIG.CHECKOUT_URL); });
+document.querySelectorAll("[data-free]").forEach(function (a) { a.href = withTags(CONFIG.FREE_URL); });
+
+/* Hero video: the banner is the poster. Nothing loads from YouTube until the visitor presses play. */
+if (/^[\w-]{6,20}$/.test(CONFIG.VIDEO_ID)) {
+  var media = document.getElementById("media"), play = document.getElementById("play");
+  media.classList.add("video"); play.hidden = false;
+  play.addEventListener("click", function () {
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + CONFIG.VIDEO_ID + "?autoplay=1&rel=0&modestbranding=1";
+    f.title = "The Vault: how a session works";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true;
+    media.appendChild(f); play.hidden = true;
+  });
+}
+</script>
+</body>
+</html>
